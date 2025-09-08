@@ -1,0 +1,3 @@
+user = '[{"ID": 1, "uname": "Chitsa", "pword": "Chitsa01","Roll": "Admin"},'
+		+'{"ID": 2,"uname": "Lekula","pword": "Lekula02","Roll": "User"},'
+		+'{"ID": 3,"uname": "Tebogo","pword": "TEE03","Roll": "Admin"}]'
